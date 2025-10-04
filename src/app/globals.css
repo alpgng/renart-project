@@ -24,3 +24,60 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.product-carousel {
+  padding-bottom: 10px !important;
+}
+
+.custom-swiper-button-prev,
+.custom-swiper-button-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.custom-swiper-button-prev:hover,
+.custom-swiper-button-next:hover {
+  background-color: #f5f5f5;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.custom-swiper-button-prev {
+  left: 10px;
+}
+
+.custom-swiper-button-next {
+  right: 10px;
+}
+
+.custom-swiper-button-prev::after,
+.custom-swiper-button-next::after {
+  font-family: "swiper-icons";
+  font-size: 18px;
+  color: #333333;
+  font-weight: bold;
+}
+
+.custom-swiper-button-prev::after {
+  content: "prev";
+}
+
+.custom-swiper-button-next::after {
+  content: "next";
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: #333333 !important;
+}
